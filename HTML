@@ -1,43 +1,89 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Login Page</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+
   <style>
     body {
-      font-family: Arial;
-      background: #f4f4f4;
-      display: flex;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
       height: 100vh;
+      display: flex;
       justify-content: center;
       align-items: center;
     }
-    .login-box {
-      background: white;
-      padding: 20px;
-      border-radius: 10px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    .login-container {
+      background: #ffffff;
+      width: 350px;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      text-align: center;
     }
+
+    .logo {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
     input {
       width: 100%;
-      padding: 10px;
+      padding: 12px;
       margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 14px;
     }
+
     button {
       width: 100%;
-      padding: 10px;
-      background: black;
+      padding: 12px;
+      background: #000;
       color: white;
       border: none;
+      border-radius: 10px;
+      font-size: 15px;
       cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    .footer-text {
+      margin-top: 15px;
+      font-size: 13px;
+      color: gray;
     }
   </style>
 </head>
 <body>
-  <div class="login-box">
-    <h2>Login</h2>
-    <input id="user" type="text" placeholder="Username">
-    <input id="pass" type="password" placeholder="Password">
+
+  <div class="login-container">
+    <!-- Replace this with your own logo URL -->
+    <img class="logo" src="https://via.placeholder.com/70" alt="Logo">
+
+    <h2>Welcome Back</h2>
+
+    <input id="user" type="text" placeholder="Username" />
+    <input id="pass" type="password" placeholder="Password" />
+
     <button onclick="login()">Login</button>
+
+    <p class="footer-text">Don’t have an account? Create one</p>
   </div>
 
   <script>
@@ -48,9 +94,11 @@
       if (u === "admin" && p === "1234") {
         alert("Login Successful!");
       } else {
-        alert("Invalid credentials");
+        alert("Invalid username or password");
       }
     }
   </script>
+
 </body>
 </html>
+
